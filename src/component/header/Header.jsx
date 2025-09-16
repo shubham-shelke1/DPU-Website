@@ -6,6 +6,7 @@ function Header() {
             <div className={styles.all}>
                 <div className={styles.Topbanner}>
                     <img src="https://pharmacy.dypvp.edu.in/images/new-logo.png" alt="College Logo" />
+             
                 </div>
 
                 <div className={styles.h}>
