@@ -1,34 +1,40 @@
-import { useState } from 'react'
-import './index.css'
+import { useState } from "react";
+import "./index.css";
 
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './component/navbar/Navbar'
-import AboutusPages from './pages/AboutusPages'
-import AdmissionPages from './pages/AdmissionPages'
-import CulturalPages from './pages/CulturalPages'
-import EventsPages from './pages/EventsPages'
-import IqacPages from './pages/IqacPages'
-import LibraryPages from './pages/LibraryPages'
-import TrainingAndPlacementsPages from './pages/TrainingAndPlacementsPages'
-import HomePages from './pages/HomePages'
-import Header from './component/header/Header'
-import MandatiyPages from './pages/MandatiyPages'
-import ScholrPages from './pages/ScholrPages'
-import ArtsPages from './pages/ArtsPages'
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./component/navbar/Navbar";
+import AboutusPages from "./pages/AboutusPages";
+import AdmissionPages from "./pages/AdmissionPages";
+import CulturalPages from "./pages/CulturalPages";
+import EventsPages from "./pages/EventsPages";
+import IqacPages from "./pages/IqacPages";
+import LibraryPages from "./pages/LibraryPages";
+import TrainingAndPlacementsPages from "./pages/TrainingAndPlacementsPages";
+import HomePages from "./pages/HomePages";
+import Header from "./component/header/Header";
+import MandatiyPages from "./pages/MandatiyPages";
+import ScholrPages from "./pages/ScholrPages";
+import ArtsPages from "./pages/ArtsPages";
 
-import Footer from './component/footer/Footer'
-import InternshipPages from './pages/InternshipPages'
-import GallaryPages from './pages/GallaryPages'
-import Form from './component/form/Form'
-import Count from './component/count/Count'
-
-
-
+import Footer from "./component/footer/Footer";
+import InternshipPages from "./pages/InternshipPages";
+import GallaryPages from "./pages/GallaryPages";
+import Form from "./component/form/Form";
+import Count from "./component/count/Count";
+import Principal from "./component/profile/Principal";
+import Chairman from "./component/profile/Chairman";
+import Commerce from "./component/arts/Commerce";
+import Science from "./component/arts/Science";
+import Diploma from "./component/arts/Diploma";
+import Bvoc from "./component/arts/Bvoc";
+import StudentPage from "./pages/StudentPage";
+import Student from "./component/studentcorner/Student";
+import Cultural from "./component/cultural/Cultural";
 
 // import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
@@ -36,7 +42,6 @@ function App() {
       <Navbar />
 
       <Routes>
-
         <Route path="/aboutus" element={<AboutusPages />} />
         <Route path="/admission" element={<AdmissionPages />} />
         <Route path="/cultural" element={<CulturalPages />} />
@@ -45,36 +50,32 @@ function App() {
         <Route path="/iqac" elementl={<IqacPages />} />
         <Route path="/library" element={<LibraryPages />} />
         {/* <Route path="/studentcorner"  element={<StudentcornerPages />}  /> */}
-        <Route path="/trainingandplacement" element={<TrainingAndPlacementsPages />} />
+        <Route
+          path="/trainingandplacement"
+          element={<TrainingAndPlacementsPages />}
+        />
         <Route path="/mandatiy" element={<MandatiyPages />} />
         <Route path="/scholr" element={<ScholrPages />} />
 
-
         <Route path="informationbrouch" element={<MandatiyPages />} />
         <Route path="arts" element={<ArtsPages />} />
-        <Route path="internship" element={<InternshipPages/>} />
-        <Route path="gallary" element={<GallaryPages/>} />
+        <Route path="internship" element={<InternshipPages />} />
+        <Route path="gallary" element={<GallaryPages />} />
         <Route path="/form" element={<Form />} />
-                <Route path="/count" element={<Count/>} />
-
-        
-
-
-
-
-
-
-
-
-
-
+        <Route path="/count" element={<Count />} />
+        <Route path="/principal" element={<Principal />} />
+        <Route path="/chairman" element={<Chairman />} />
+        <Route path="/science" element={<Science />} />
+        <Route path="/commerce" element={<Commerce />} />
+        <Route path="/diploma" element={<Diploma />} />
+        <Route path="/Bvoc" element={<Bvoc />} />
+        <Route path="/student" element={<Student />} />
+        <Route path="/cultural" element={<Cultural />} />
       </Routes>
 
-      <Footer />  
-
-
+      <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

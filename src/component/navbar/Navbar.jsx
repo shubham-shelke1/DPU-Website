@@ -120,8 +120,8 @@ function Navbar() {
             >
               <NavLink to="#">Profile</NavLink>
               <ul className={`${styles.subDropdownMenu} ${profileDropdown ? styles.show : ""}`}>
-                <li><NavLink to="/" onClick={closeAllDropdowns}>Chairman</NavLink></li>
-                <li><NavLink to="/" onClick={closeAllDropdowns}>Principal</NavLink></li>
+                <li><NavLink to="/chairman" onClick={closeAllDropdowns}>Chairman</NavLink></li>
+                <li><NavLink to="/principal" onClick={closeAllDropdowns}>Principal</NavLink></li>
               </ul>
             </li>
           </ul>
@@ -154,13 +154,13 @@ function Navbar() {
               <NavLink to="#">Courses</NavLink>
               <ul className={`${styles.subDropdownMenu} ${academicsDropdown ? styles.show : ""}`}>
                 <li><NavLink to="/Arts" onClick={closeAllDropdowns}>Arts</NavLink></li>
-                <li><NavLink to="/" onClick={closeAllDropdowns}>Commerce</NavLink></li>
-                <li><NavLink to="/" onClick={closeAllDropdowns}>Science</NavLink></li>
+                <li><NavLink to="/commerce" onClick={closeAllDropdowns}>Commerce</NavLink></li>
+                <li><NavLink to="/science" onClick={closeAllDropdowns}>Science</NavLink></li>
                 <li><NavLink to="/abou" onClick={closeAllDropdowns}>Certificate Course</NavLink></li>
-                <li><NavLink to="/aboutu" onClick={closeAllDropdowns}>B VOC</NavLink></li>
-                <li><NavLink to="/about" onClick={closeAllDropdowns}>P G Diploma</NavLink></li>
+                <li><NavLink to="/Bvoc" onClick={closeAllDropdowns}>B VOC</NavLink></li>
+                <li><NavLink to="/diploma" onClick={closeAllDropdowns}>P G Diploma</NavLink></li>
               </ul>
-            </li>
+            </li> 
             <li>
               <a 
                 href="https://acs.dypvp.edu.in/Downloads/Academic-Calendar-23-24.pdf" 
@@ -284,7 +284,7 @@ function Navbar() {
                   NSS
                 </a>
               </li>
-              <li><NavLink to="?" onClick={closeAllDropdowns}>Student Development Board</NavLink></li>
+              <li><NavLink to="/student" onClick={closeAllDropdowns}> Student Developement Board </NavLink></li>
             </ul>
           </ul>
         </li>
@@ -332,10 +332,10 @@ function Navbar() {
           onMouseLeave={!isMobile ? () => setCultureDropdown(false) : undefined}
           onClick={isMobile ? () => toggleDropdown(setCultureDropdown) : undefined}
         >
-          <NavLink to="?">Culture</NavLink>
+          <NavLink to="cultural">Culture</NavLink>
           <ul className={`${styles.dropdownMenu} ${cultureDropdown ? styles.show : ""}`}>
-            <li><NavLink to="Cultural" onClick={closeAllDropdowns}>Events</NavLink></li>
-            <li><NavLink to="/cultural" onClick={closeAllDropdowns}>Cultural</NavLink></li>
+            <li><NavLink to="/cultural" onClick={closeAllDropdowns}>cultural</NavLink></li>
+            {/* <li><NavLink to="/cultural" onClick={closeAllDropdowns}>Cultural</NavLink></li> */}
           </ul>
         </li>
 

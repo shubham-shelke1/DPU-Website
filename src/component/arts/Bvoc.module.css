@@ -1,0 +1,104 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  background: #fff5f5;
+  min-height: 100vh;
+}
+
+.heading {
+  font-size: 2.8rem;
+  text-align: center;
+  color: #b91c1c;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.heading::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 4px;
+  background-color: #ef4444;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+
+.overview {
+  background: #fff;
+  border-left: 6px solid #ef4444;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+  padding: 30px;
+  margin-bottom: 50px;
+}
+
+.course {
+  background: #fff;
+  border-left: 6px solid #ef4444;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(185, 28, 28, 0.2);
+  padding: 30px;
+  margin-bottom: 40px;
+  transition: all 0.4s ease;
+}
+
+.course:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(185, 28, 28, 0.3);
+}
+
+.course h2 {
+  color: #b91c1c;
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.course h3 {
+  color: #991b1b;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.semesterBox {
+  background: #fee2e2;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 12px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.semesterBox:hover {
+  background: #fecaca;
+}
+
+.semesterBox h4 {
+  color: #b91c1c;
+  margin-bottom: 8px;
+}
+
+.semesterBox ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #333;
+}
+
+.careerList {
+  list-style-type: circle;
+  margin-left: 25px;
+  color: #333;
+}
+
+.careerList li {
+  margin-bottom: 5px;
+}
